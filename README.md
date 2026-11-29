@@ -27,4 +27,4 @@ Software Engineer based in Nairobi, Kenya — crafting thoughtful web, mobile, a
 ---
 
 ### 🔥 GitHub Streak
-[![GitHub Streak](https://demolab.com)](https://git.io)
+[![GitHub Streak](https://demolab.com)](https://demolab.com)
